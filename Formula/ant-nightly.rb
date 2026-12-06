@@ -3,7 +3,7 @@
 class AntNightly < Formula
   desc "Lightweight JavaScript runtime (nightly)"
   homepage "https://antjs.org"
-  version "17.1.0.1796480470"
+  version "17.1.0.1796567078"
   license "MIT"
 
   livecheck do
@@ -14,33 +14,33 @@ class AntNightly < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://manifest.antjs.org/v1/download/ant/darwin-aarch64?branch=master&run_id=47530031420",
+      url "https://manifest.antjs.org/v1/download/ant/darwin-aarch64?branch=master&run_id=47660662797",
           using:  :nounzip,
           rename: "ant"
-      sha256 "77aec36f477e7ec18ba62742b2c794d00de7245f204ea9cc8ac64d5a56e0aa16"
+      sha256 "473e71575f3535b692f9ac7cdfd47a89c7cf47453893821c3a7c361da79f15bc"
     end
 
     on_intel do
-      url "https://manifest.antjs.org/v1/download/ant/darwin-x64?branch=master&run_id=47530031420",
+      url "https://manifest.antjs.org/v1/download/ant/darwin-x64?branch=master&run_id=47660662797",
           using:  :nounzip,
           rename: "ant"
-      sha256 "f6b4dbac2682f27674fbba7509e4593c1cdce2335173fa03e63eaf9af92c41cf"
+      sha256 "feba7fe8caa847de95921f72a6549d6ec040ea3f0932eb5beebd37f3f310886c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://manifest.antjs.org/v1/download/ant/linux-aarch64?branch=master&run_id=47530031420",
+      url "https://manifest.antjs.org/v1/download/ant/linux-aarch64?branch=master&run_id=47660662797",
           using:  :nounzip,
           rename: "ant"
-      sha256 "72d01e0ae33815a1fd7f554b39281a6ab6f2ebd133cc65be781482031bb9c8ae"
+      sha256 "3c8e4c984f1695082224ac4181275cdf44dc15529d054f151ae96914704fca4e"
     end
 
     on_intel do
-      url "https://manifest.antjs.org/v1/download/ant/linux-x64?branch=master&run_id=47530031420",
+      url "https://manifest.antjs.org/v1/download/ant/linux-x64?branch=master&run_id=47660662797",
           using:  :nounzip,
           rename: "ant"
-      sha256 "81ece809c11a4c3e6a070f5c5c23780341b9d55ece0d0de8700bb808a79402b9"
+      sha256 "9e544849d33d9944588c8feba6f39fd5652b8218499c896401cebaafc53f9646"
     end
   end
 
