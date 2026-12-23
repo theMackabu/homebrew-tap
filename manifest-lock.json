@@ -31,32 +31,32 @@
   },
   "canary": {
     "darwin-aarch64": {
-      "version": "18.1.930dddb6.0",
-      "build_timestamp": 1797943277,
-      "revision": "930dddb66f616ca5edf54753aa8072752e32ec95",
-      "download_url": "https://manifest.antjs.org/v1/download/ant/darwin-aarch64?branch=master&run_id=51060007178",
-      "sha256": "4dc2ec2314b6b9ae8ae7b0737a350a3fc221eac9ac329f72829e3710aa3ac01d"
+      "version": "18.1.13b26712.0",
+      "build_timestamp": 1798028276,
+      "revision": "13b26712eeeb2ad523b99a3e9d8f58f19afd636c",
+      "download_url": "https://manifest.antjs.org/v1/download/ant/darwin-aarch64?branch=master&run_id=51330217778",
+      "sha256": "a09fd0ca482c15144c8e689b49b372a27c1d1e439af7de57d3021f65b0ba776d"
     },
     "darwin-x64": {
-      "version": "18.1.930dddb6.0",
-      "build_timestamp": 1797943277,
-      "revision": "930dddb66f616ca5edf54753aa8072752e32ec95",
-      "download_url": "https://manifest.antjs.org/v1/download/ant/darwin-x64?branch=master&run_id=51060007178",
-      "sha256": "4df9a0719ada46dd7e56899fb8de0b16f7d01faa571a4c0554859fa951d35f73"
+      "version": "18.1.13b26712.0",
+      "build_timestamp": 1798028276,
+      "revision": "13b26712eeeb2ad523b99a3e9d8f58f19afd636c",
+      "download_url": "https://manifest.antjs.org/v1/download/ant/darwin-x64?branch=master&run_id=51330217778",
+      "sha256": "75119aee47b89bf5cd6a9fa4de32583c233883ba7bb3748eb52b150a26fce43a"
     },
     "linux-aarch64": {
-      "version": "18.1.930dddb6.0",
-      "build_timestamp": 1797943277,
-      "revision": "930dddb66f616ca5edf54753aa8072752e32ec95",
-      "download_url": "https://manifest.antjs.org/v1/download/ant/linux-aarch64?branch=master&run_id=51060007178",
-      "sha256": "e694cce0429eba709878a6259347da746d9c0df9b7bb0450698c026512928d52"
+      "version": "18.1.13b26712.0",
+      "build_timestamp": 1798028276,
+      "revision": "13b26712eeeb2ad523b99a3e9d8f58f19afd636c",
+      "download_url": "https://manifest.antjs.org/v1/download/ant/linux-aarch64?branch=master&run_id=51330217778",
+      "sha256": "6aa18bc8364f7957fc24297d26154447ca61d56e128158dec6965dfbec8bf283"
     },
     "linux-x64": {
-      "version": "18.1.930dddb6.0",
-      "build_timestamp": 1797943277,
-      "revision": "930dddb66f616ca5edf54753aa8072752e32ec95",
-      "download_url": "https://manifest.antjs.org/v1/download/ant/linux-x64?branch=master&run_id=51060007178",
-      "sha256": "1b02aed11bb32dd5d80c00a525b03b9dcb9be68797dd3fe78419d2c5c0b6ddef"
+      "version": "18.1.13b26712.0",
+      "build_timestamp": 1798028276,
+      "revision": "13b26712eeeb2ad523b99a3e9d8f58f19afd636c",
+      "download_url": "https://manifest.antjs.org/v1/download/ant/linux-x64?branch=master&run_id=51330217778",
+      "sha256": "3b5d5e3cd2dfbe9bbacc188724146ea8009af9e061ebd00754d3d2dc3a6ae536"
     }
   }
 }
